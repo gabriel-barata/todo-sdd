@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Afazeres</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Lista de Afazeres</h1>
+
+    <form id="form-criar-tarefa">
+      <div class="campo">
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo" name="titulo" maxlength="100" required />
+      </div>
+      <div class="campo">
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" name="descricao" maxlength="500"></textarea>
+      </div>
+      <p id="erro-criar-tarefa" class="erro" hidden></p>
+      <button type="submit">Criar tarefa</button>
+    </form>
+
+    <section aria-live="polite">
+      <h2>Tarefas</h2>
+      <p id="lista-vazia" hidden>Nenhuma tarefa cadastrada até o momento.</p>
+      <ul id="lista-tarefas"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
